@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- loyalty improvements batch 3
+## Sprint 5031 (2026-12-15 08:04)
+- window perch: checkout service hardening
+- Retry policy aligned with platform defaults
