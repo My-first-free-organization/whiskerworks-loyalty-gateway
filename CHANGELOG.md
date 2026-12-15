@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.2.0
-- loyalty improvements batch 1
+## 0.3.0
+- loyalty improvements batch 2
