@@ -9,7 +9,7 @@ export interface WindowPerchRequest {
 
 export class WindowPerchService {
   private readonly log = new Logger('window-perch');
-  private readonly maxRetries = 6;
+  private readonly maxRetries = 4;
 
   async handle(req: WindowPerchRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
